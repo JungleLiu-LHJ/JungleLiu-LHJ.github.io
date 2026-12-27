@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Snowline · Privacy policy | 雪线 · 隐私政策</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152238;background:#f6f8fb;font:17px/1.7 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(92%,720px);margin-inline:auto}
+header,nav,footer,.logo{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header,footer{justify-content:space-between;border-bottom:1px solid #d2ddea;padding:22px 0}
+.logo{gap:9px;font-size:16px;text-transform:uppercase;letter-spacing:.09em;font-weight:800}
+svg{width:37px;height:32px;color:#123ec5}
+a{color:#123ebc;text-underline-offset:.2em;text-decoration-thickness:1px}
+nav a{font-weight:600;font-size:15px}a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #184cea;outline-offset:5px}
+main{padding:34px 0}article+article{margin-top:3em}
+h1,h2{letter-spacing:-.02em;line-height:1.21;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.2rem);margin:0}
+h2{font-size:clamp(1.28rem,4vw,1.56rem);margin:1.6em 0 .6em}
+p{margin:0 0 1em}.date,footer{color:#475972;font-size:.9rem}.date{margin-top:12px}
+.intro{font-size:1.15rem;margin-top:1.4em;line-height:1.58}
+.contact{background:#e6edff;border-radius:16px;padding:22px 24px;margin:30px 0 38px}
+.contact h2{margin-top:0}.contact p{margin:0}
+ol{padding-inline-start:1.4em}li+li{margin-top:.7em}li::marker{color:#123ebc;font-weight:700}
+footer{border:0;border-top:1px solid #d2ddea;margin-bottom:24px}
+article{scroll-margin-top:104px}html[lang=zh-Hans] [lang=en]:not([data-toggle]),html[lang=en] [lang=zh-Hans]:not([data-toggle]){display:none}
+@media(max-width:500px){body{font-size:16px}header,main,footer{width:89%}header{padding:17px 0}main{padding:26px 0}}
+</style>
+<script>
+function showLanguage() {
+ const code = location.hash.slice(1);
+ const chinese = code === 'zh-Hans' || (code !== 'en' && navigator.language.toLowerCase().startsWith('zh'));
+ document.documentElement.lang = chinese ? 'zh-Hans' : 'en';
+}
+showLanguage();
+addEventListener('hashchange', showLanguage);
+</script>
+<noscript><style>html[lang=en] [lang=zh-Hans]:not([data-toggle]){display:revert}</style></noscript>
+</head>
+<body>
+<header>
+<div class="logo">
+<svg viewBox="0 0 44 36" aria-hidden="true" fill="currentColor"><path d="M1 31 14 10l6 9L29 4l14 27H1Zm24-11 4-2 5 2-5-9-4 9ZM8 27h12l-6-10-6 10Z" fill-rule="evenodd"/></svg>
+Snowline</div>
+<nav><a href="#en" data-toggle lang="en">English</a><a href="#zh-Hans" data-toggle lang="zh-Hans">简体中文</a></nav>
+</header>
+<main>
+<article lang="en" id="en">
+<h1>Privacy policy</h1>
+<p class="date">Updated December 27, 2026 · Snowline for iPhone</p>
+<p class="intro">Snowline connects nearby phones for live voice conversations. You don’t need a Snowline account. The developer does not collect your conversations or profile, operate a voice server, or track you for advertising. Snowline has no advertising or analytics SDKs.</p>
+<h2>Who can hear you</h2>
+<p>You start in listen-only mode. When you turn on the microphone, Snowline detects speech on your phone and transmits it to the channel. This can continue in the background or with the screen locked. Mute to stop capturing audio, or leave to disconnect. The local microphone test does not transmit.</p>
+<p><strong>Public channel.</strong> Nearby participants can see your nickname and avatar color. Your profile photo stays out of this channel. Anyone connected, including new arrivals, can hear you when you speak. Devices on the same Wi-Fi network may connect from farther away. Use Block to stop audio in both directions with a participant for this visit.</p>
+<p><strong>Private teams.</strong> Local network discovery can reveal the team name and technical identifiers to nearby devices. Team members exchange nicknames, membership records, and connection information. Phones can share your chosen avatar with teammates. Other members’ phones may relay voice. Each link is encrypted, but relayed conversations are not end-to-end encrypted. Share invites only with people you trust.</p>
+<h2>Permission choices</h2>
+<p>Snowline uses local network access to discover and connect to peers, and the camera to read invite codes on your phone. It does not save camera footage. If you choose a profile photo, the system photo picker shares the selected image. Snowline makes a small copy for your avatar. To withdraw permission, turn off access in iPhone Settings. You can replace the photo with a color in Snowline.</p>
+<h2>Storage and deletion</h2>
+<p>Voice is buffered in memory for real-time playback and forwarding. Snowline does not save conversations or a public-channel history. Your settings, nickname, avatar, and up to seven recent teams are stored locally. Snowline uses local timing information to manage voice buffers and measure connection delays. It does not request GPS access. Team records include names, membership history, and credentials used to reconnect. Recent team records are replaced as new teams take their place.</p>
+<p>Delete the app from your iPhone to remove its local data. Offloading the app keeps its data. Deleting your copy does not remove team records held by other participants or purchases on your Apple Account. Snowline cannot prevent other people from recording what they hear.</p>
+<h2>Purchases, websites and support</h2>
+<p>These pages are hosted on GitHub Pages. When you visit them, your browser sends a web request including your IP address to GitHub. See <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s privacy statement</a>. The pages contain no advertising or analytics scripts.</p>
+<p>Apple processes purchases. Snowline checks Captain Access through StoreKit. The developer does not receive your payment card information. See <a href="https://www.apple.com/legal/privacy/">Apple’s privacy policy</a> for Apple’s services.</p>
+<p>If you email support, the developer receives your email address and the details you choose to send. These are used to handle your request and kept only as long as needed to resolve it or meet applicable recordkeeping obligations. For privacy questions, corrections or deletion requests, email <a href="mailto:405153053@qq.com">405153053@qq.com</a>.</p>
+</article>
+<article lang="zh-Hans" id="zh-Hans">
+<h1>雪线隐私政策</h1>
+<p class="date">更新于 2026 年 12 月 27 日 · 雪线 iPhone 版</p>
+<p class="intro">雪线让附近的手机直接进行实时语音对讲。使用时无需注册雪线账号。开发者不收集通话或个人资料，不运营语音服务器，也不进行广告追踪。雪线不含广告或统计分析 SDK。</p>
+<h2>谁能听到你说话</h2>
+<p>进入频道时默认只收听。开启麦克风后，雪线在手机上检测人声，并将语音发给频道内的用户。切到后台或锁屏后，对讲仍可能继续。静音可停止采集，退出可断开连接。设置中的本机麦克风试说不会向其他设备发送语音。</p>
+<p><strong>公开频道。</strong>附近已连接的用户可看到你的昵称和头像颜色。公开频道不发送头像照片。你开麦说话时，已连接的人和之后加入的人都能听到。同一无线局域网内更远处的设备也可能连接。点「屏蔽」可在本次访问期间停止与该用户双向收发语音。</p>
+<p><strong>私密队伍。</strong>附近设备可通过本地网络发现队伍名称和连接标识。队员之间会交换昵称、成员记录和连接信息，也可看到你设置的头像。其他队员的手机可能中继语音。每段连接单独加密，经中继的语音没有端到端加密。请仅向信任的人展示邀请码。</p>
+<h2>权限与选择</h2>
+<p>雪线使用本地网络权限发现并连接附近设备，使用相机在本机识别入队二维码，不保存相机画面。设置头像时，系统照片选择器提供你选中的图片，雪线会制作一份缩略图。你可以在 iPhone 设置中撤回授权，在雪线设置中选择颜色来替换照片。</p>
+<h2>保存与删除</h2>
+<p>雪线仅在内存中短暂缓冲语音以便播放和中继，不保存对讲录音或公开频道历史。雪线使用本机计时信息管理语音缓冲并测量连接延迟，无需 GPS 定位权限。设置、昵称、头像和最近最多 7 支队伍的记录保存在本机。队伍记录包括名称、成员变动和重连凭据。加入更多队伍时，较早的记录会被替换。</p>
+<p>在 iPhone 上选择「删除 App」可移除本机的应用数据。「卸载 App」会保留数据。删除本机数据无法清除其他队员设备中的队伍记录或 Apple 账户中的购买记录。雪线无法阻止其他人自行录制他们听到的声音。</p>
+<h2>购买、网页与联系</h2>
+<p>隐私政策和支持页由 GitHub Pages 托管。打开页面时，浏览器会向 GitHub 发送包含 IP 地址的网页请求。详情见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub 隐私声明</a>。页面不含广告或统计分析脚本。</p>
+<p>Apple 处理付款，雪线通过 StoreKit 核实队长权限。开发者不会收到你的银行卡信息。有关 Apple 服务的详情，请参阅 <a href="https://www.apple.com/legal/privacy/">Apple 隐私政策</a>。</p>
+<p>如果你通过邮件联系技术支持，开发者会收到你的邮箱和你主动提供的信息。这些信息仅用于处理你的请求，在解决问题和履行适用的记录保存义务所需期间保留。如需咨询、更正或删除信息，请联系 <a href="mailto:405153053@qq.com">405153053@qq.com</a>。</p>
+</article>
+</main>
+<footer>
+<span>Snowline · 雪线</span>
+<a href="support.html#en" lang="en">Support</a>
+<a href="support.html#zh-Hans" lang="zh-Hans">技术支持</a>
+</footer>
+</body>
+</html>
