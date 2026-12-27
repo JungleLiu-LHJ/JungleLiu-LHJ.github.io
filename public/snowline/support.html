@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Snowline · Support | 雪线 · 技术支持</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#152238;background:#f6f8fb;font:17px/1.7 system-ui,-apple-system,sans-serif;overflow-wrap:anywhere}
+header,main,footer{width:min(92%,720px);margin-inline:auto}
+header,nav,footer,.logo{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+header,footer{justify-content:space-between;border-bottom:1px solid #d2ddea;padding:22px 0}
+.logo{gap:9px;font-size:16px;text-transform:uppercase;letter-spacing:.09em;font-weight:800}
+svg{width:37px;height:32px;color:#123ec5}
+a{color:#123ebc;text-underline-offset:.2em;text-decoration-thickness:1px}
+nav a{font-weight:600;font-size:15px}a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid #184cea;outline-offset:5px}
+main{padding:34px 0}article+article{margin-top:3em}
+h1,h2{letter-spacing:-.02em;line-height:1.21;text-wrap:balance}
+h1{font-size:clamp(2rem,7vw,3.2rem);margin:0}
+h2{font-size:clamp(1.28rem,4vw,1.56rem);margin:1.6em 0 .6em}
+p{margin:0 0 1em}.date,footer{color:#475972;font-size:.9rem}.date{margin-top:12px}
+.intro{font-size:1.15rem;margin-top:1.4em;line-height:1.58}
+.contact{background:#e6edff;border-radius:16px;padding:22px 24px;margin:30px 0 38px}
+.contact h2{margin-top:0}.contact p{margin:0}
+ol{padding-inline-start:1.4em}li+li{margin-top:.7em}li::marker{color:#123ebc;font-weight:700}
+footer{border:0;border-top:1px solid #d2ddea;margin-bottom:24px}
+article{scroll-margin-top:104px}html[lang=zh-Hans] [lang=en]:not([data-toggle]),html[lang=en] [lang=zh-Hans]:not([data-toggle]){display:none}
+@media(max-width:500px){body{font-size:16px}header,main,footer{width:89%}header{padding:17px 0}main{padding:26px 0}}
+</style>
+<script>
+function showLanguage() {
+ const code = location.hash.slice(1);
+ const chinese = code === 'zh-Hans' || (code !== 'en' && navigator.language.toLowerCase().startsWith('zh'));
+ document.documentElement.lang = chinese ? 'zh-Hans' : 'en';
+}
+showLanguage();
+addEventListener('hashchange', showLanguage);
+</script>
+<noscript><style>html[lang=en] [lang=zh-Hans]:not([data-toggle]){display:revert}</style></noscript>
+</head>
+<body>
+<header>
+<div class="logo">
+<svg viewBox="0 0 44 36" aria-hidden="true" fill="currentColor"><path d="M1 31 14 10l6 9L29 4l14 27H1Zm24-11 4-2 5 2-5-9-4 9ZM8 27h12l-6-10-6 10Z" fill-rule="evenodd"/></svg>
+Snowline</div>
+<nav><a href="#en" data-toggle lang="en">English</a><a href="#zh-Hans" data-toggle lang="zh-Hans">简体中文</a></nav>
+</header>
+<main>
+<article lang="en" id="en">
+<h1>Support</h1>
+<p class="intro">Snowline is a local voice intercom for nearby iPhones running iOS 17 or later. Turn on Wi-Fi on each phone. You don’t need a router or internet access for voice.</p>
+<section class="contact">
+<h2>Get help or report abuse</h2>
+<p>Email <a href="mailto:405153053@qq.com">405153053@qq.com</a>. For technical problems, include your iPhone model, iOS version, Snowline version, and what happened. Keep private details, invitation codes, and payment information out of your message.</p>
+</section>
+<h2>How do I connect?</h2>
+<p>On each phone, open <strong>Nearby Intercom</strong> and tap <strong>Listen in</strong>. Allow Local Network access. You can listen for free. To speak to everyone connected, tap <strong>Enable Public Mic</strong> and allow microphone access. Mute or leave when you finish.</p>
+<p>For a private team, one person selects <strong>Create Team</strong>. Other members select <strong>Join Team</strong> and scan any teammate’s current invite. Each team can have up to eight people including the captain.</p>
+<h2>Why can’t I hear anyone?</h2>
+<ol>
+<li>Bring the phones closer, keep Wi-Fi on, and check Local Network permission for Snowline in iPhone Settings.</li>
+<li>Make sure everyone is in the same channel or team. Ask the speaker to enable their microphone. Try the local microphone test in Snowline Settings.</li>
+<li>Reopen Snowline after a long quiet period with the phone locked. Reconnect your headset and resume audio if prompted. If an invite has expired, scan a fresh code.</li>
+</ol>
+<h2>Who needs Captain Access?</h2>
+<p>Only the person creating or reopening a private team needs the one-time purchase. Joining a team and using the public channel are free. To restore a purchase, connect to the internet, sign in to the original Apple Account for purchases, and choose <strong>Restore Purchases</strong> in Snowline Settings or on the purchase screen. TestFlight access applies only to the beta.</p>
+<h2>How do I handle unwanted contact?</h2>
+<p>In the public channel, tap <strong>Block</strong> next to a participant to silence audio in both directions for this visit. You can also leave the channel or team. To report harassment or inappropriate content, email <a href="mailto:405153053@qq.com?subject=Snowline%20report">Snowline support</a> with the nickname, approximate time, and a brief description. Snowline does not keep recordings or a central directory of participants.</p>
+</article>
+<article lang="zh-Hans" id="zh-Hans">
+<h1>雪线技术支持</h1>
+<p class="intro">雪线让附近的 iPhone 通过本地网络实时对讲。每台手机需运行 iOS 17 或更高版本，并打开 Wi-Fi。对讲无需路由器或互联网。</p>
+<section class="contact">
+<h2>获取帮助或举报</h2>
+<p>请发邮件至 <a href="mailto:405153053@qq.com">405153053@qq.com</a>。遇到技术问题时，请注明 iPhone 机型、iOS 版本、雪线版本和出现问题的步骤。请勿发送隐私信息、入队二维码或付款资料。</p>
+</section>
+<h2>如何连接？</h2>
+<p>在每台手机上打开「附近公开对讲」，点「进入收听」并允许访问本地网络。收听和发言都免费。要让所有已连接的人听到你说话，点「开启公开麦克风」并允许访问麦克风。结束后请静音或退出。</p>
+<p>使用私密队伍时，由一人点「创建队伍」，其他人点「加入队伍」，扫描任一队员出示的当前邀请码。每队最多 8 人，包含队长。</p>
+<h2>听不到声音怎么办？</h2>
+<ol>
+<li>先让手机彼此靠近，确保 Wi-Fi 已开启。在 iPhone 设置中检查雪线的本地网络权限。</li>
+<li>确认大家已进入同一频道或同一支队伍。请说话的人检查麦克风是否开启，并在雪线设置里使用「打开麦克风试说（仅本机）」。</li>
+<li>如果锁屏期间长时间无人说话，请重新打开雪线。检查耳机连接，如有提示，点「恢复音频」。如果邀请码过期，请重新扫码。</li>
+</ol>
+<h2>谁需要购买队长权限？</h2>
+<p>只有创建或重新开放私密队伍的人需要一次性买断，队员加入和公开频道对讲都免费。恢复购买时，请联网并使用原购买时的 Apple 账户，在雪线设置或购买页点「恢复购买」。TestFlight 免费权限仅在测试版中生效。</p>
+<h2>遇到骚扰怎么办？</h2>
+<p>在公开频道中，点对方旁边的「屏蔽」，即可在本次访问中停止与对方双向收发语音。你也可以退出频道或离开队伍。如需举报骚扰或不当内容，请将对方昵称、大致时间和简短情况说明发给<a href="mailto:405153053@qq.com?subject=Snowline%20report">雪线技术支持</a>。雪线不保存通话录音，也没有集中管理的用户目录。</p>
+</article>
+</main>
+<footer>
+<span>Snowline · 雪线</span>
+<a href="privacy.html#en" lang="en">Privacy policy</a>
+<a href="privacy.html#zh-Hans" lang="zh-Hans">隐私政策</a>
+</footer>
+</body>
+</html>
